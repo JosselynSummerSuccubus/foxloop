@@ -1,0 +1,8 @@
+Here's the confirmation:
+
+**Timestamp Format**: The project uses a 24-hour time format with timestamps in the format `HHMMSSMMDDYYYY`. This means each file will have a unique identifier consisting of hours, minutes, seconds, month (as a two-digit number), day, and year.
+
+For example: `14542109232020` represents `14:54:10 23/02/2020`.
+
+**Local-only**: All I/O operations will be performed locally, without any remote access or external dependencies.
+
