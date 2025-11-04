@@ -1,0 +1,1 @@
+Confirm foxloop writes timestamped input/output and commits them.

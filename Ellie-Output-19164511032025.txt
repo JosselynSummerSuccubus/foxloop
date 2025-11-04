@@ -1,0 +1,10 @@
+Let's take a closer look. When you run the foxloop script, it does the following:
+
+1. It reads from `Ellie-Input.txt`, which contains some initial data (think of it as a "input" file).
+2. The script then creates a timestamped copy of this input file, renaming it to something like `Ellie-Input-1430123456.txt` (where the numbers are the current timestamp in seconds since the epoch). This is called a **timestamp** – a way to label events with a specific date and time.
+3. Next, the script runs a LOCAL model using the command `ollama run ellie`. Think of this as a "model" or program that processes the input data.
+4. The output from this process gets written to another timestamped file, like `Ellie-Output-1430123456.txt`.
+5. Finally, the foxloop script reinitializes the original input file (`Ellie-Input.txt`) back to its blank state and commits all the changes (timestamped files and the updated input file) to your Git repository.
+
+In summary: yes, foxloop writes timestamped input/output files and commits them to your local Git repository.
+
