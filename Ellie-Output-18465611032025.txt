@@ -1,0 +1,14 @@
+Let's break down what this project does.
+
+**foxloop**: A **local**, self-contained process that creates a snapshot of input data, runs it through a model, generates output, and commits the results to a Git repository. Think of it as a "data pipeline" on steroids, but all happening locally on your machine.
+
+Here's how it works:
+
+1. It reads from `Ellie-Input.txt`, which is our input file.
+2. It creates a timestamped snapshot of this input data in a new file named `Ellie-Input-<HHMMSSMMDDYYYY>.txt`.
+3. Next, it runs a **LOCAL model** (think of it like a specialized computer program) using the command `ollama run ellie`. This is where the magic happens!
+4. The output from this model is written to another file named `Ellie-Output-<stamp>.txt`, where `<stamp>` is the timestamp created earlier.
+5. Finally, it reinitializes our input file (`Ellie-Input.txt`) back to a blank slate and commits any new files or changes to the Git repository.
+
+That's foxloop in a nutshell!
+
