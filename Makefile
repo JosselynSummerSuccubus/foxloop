@@ -19,3 +19,9 @@ clean-old:
 @ls -t Ellie-Output-*.txt 2>/dev/null | tail -n +51 | xargs -r rm -f
 @ls -t Ellie-Combined-*.txt 2>/dev/null | tail -n +51 | xargs -r rm -f
 @echo "Cleaned; kept latest 50."
+
+.PHONY: sync-run
+sync-run:
+	@./foxsync.sh pre || true
+	@./foxloop.sh
+	@./foxsync.sh post || true
