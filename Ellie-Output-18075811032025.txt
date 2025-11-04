@@ -1,0 +1,2 @@
+Here's the lowdown: foxloop is a local process that creates a timestamped snapshot of Ellie-Input.txt at regular intervals. It runs a local model (like 'ollama run ellie') on that snapshot, generates output in Ellie-Output-<timestamp>.txt, and then commits both the input and output files to your Git repository. Think of it like a time-stamped journal of your local model's inputs and outputs, all nicely version-controlled with Git!
+

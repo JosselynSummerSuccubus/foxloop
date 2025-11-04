@@ -1,0 +1,5 @@
+Project: foxloop — local timestamped I/O in a Git repo.
+Rules: local-only; define jargon on first use; concise, accurate.
+Task:
+
+Summarize foxloop briefly; emphasize timestamped input/output and Git commits.
