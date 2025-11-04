@@ -1,0 +1,6 @@
+Project: foxloop — local timestamped I/O in a Git repo.
+Rules: local-only; define jargon on first use; concise, accurate.
+Task:
+
+I'm testing to see if this even works. Ellie(chatgpt version) and You (olama version) keep claiming this is working. 
+Okay, so where is the "working"?

@@ -1,0 +1,14 @@
+Let's get real about foxloop.
+
+When you run `ollama run ellie`, it's supposed to create a local timestamped I/O loop inside your Git repository. Here's what that means:
+
+1. It reads the contents of Ellie-Input.txt.
+2. It takes a snapshot of that content and saves it as Ellie-Input-<HHMMSSMMDDYYYY>.txt (timestamped, like 14:30:00.12345678).
+3. It runs a local model (in this case, Ollama) on the input data, which generates some output.
+4. The output is saved to Ellie-Output-<stamp>.txt (where <stamp> is the timestamp from step 2).
+5. Finally, it reinitializes Ellie-Input.txt with an empty file.
+
+The goal is to create a loop that preserves the history of your input data and output results within your Git repository. If you're not seeing this happen, we need to troubleshoot what's going on.
+
+Can you tell me more about your environment? Are you running Ollama from within the same directory as Ellie-Input.txt, and is your Git repository up-to-date?
+
