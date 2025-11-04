@@ -1,0 +1,2 @@
+The foxloop project enables local input/output operations within a Git repository. It generates files with specific timestamps embedded in their names, following a 24-hour time format: `HHMMSSMMDDYYYY`. This pattern represents the hour (`HH`), minute (`MM`), second (`SS`), month (`MM`), day (`DD`), and year (`YYYY`). Note that this timestamp is not equivalent to epoch seconds, which measures time as a count of seconds since a specific reference point. Instead, it's a human-readable format used for filename identification.
+

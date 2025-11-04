@@ -1,0 +1,5 @@
+Project: foxloop — local timestamped I/O in a Git repo.
+Rules: local-only; define jargon on first use; concise, accurate.
+Task:
+
+In one paragraph, describe what foxloop does and state the exact timestamp pattern used in filenames as HHMMSSMMDDYYYY; explicitly say it is *not* epoch seconds.
