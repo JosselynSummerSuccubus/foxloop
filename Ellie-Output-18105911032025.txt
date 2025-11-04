@@ -1,0 +1,2 @@
+Foxloop is a script that reads input from Ellie-Input.txt, runs it through a locally stored model (like Ollama), and writes the output to Ellie-Output.txt, all while keeping track of timestamps and committing changes to the Git repository.
+
