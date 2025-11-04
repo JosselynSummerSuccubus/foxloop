@@ -1,0 +1,1 @@
+Symlink smoke test — mention HHMMSSMMDDYYYY and local-only.
