@@ -1,0 +1,1 @@
+Symlink smoke test — describe what just happened; no code; restate timestamp as HHMMSSMMDDYYYY; confirm local-only.
