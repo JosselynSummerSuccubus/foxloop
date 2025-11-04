@@ -1,0 +1,7 @@
+Here's a description of the symlink smoke test:
+
+The foxloop tool has updated the symlinks in the Git repository. The latest run stamp is 00271411042025. The symlinks now point to the corresponding files: Ellie-Input-latest.txt points to Ellie-Input-00271411042025.txt, Ellie-Combined-latest.txt points to Ellie-Combined-00271411042025.txt, and Ellie-Output-latest.txt points to Ellie-Output-00271411042025.txt. The policy remains strictly local-only, meaning that all input/output operations occur within the Git repository itself.
+
+
+Timestamp pattern: HHMMSSMMDDYYYY
+Run stamp: 00271411042025

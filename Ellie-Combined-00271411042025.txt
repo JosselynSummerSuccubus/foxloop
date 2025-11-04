@@ -1,0 +1,21 @@
+FACTS — do not contradict:
+Timestamp pattern: HHMMSSMMDDYYYY
+Run stamp: 00271411042025
+Snapshot: Ellie-Input-00271411042025.txt
+Combined: Ellie-Combined-00271411042025.txt
+Output: Ellie-Output-00271411042025.txt
+Symlinks: Ellie-Input-latest.txt, Ellie-Combined-latest.txt, Ellie-Output-latest.txt
+Policy: strictly local-only
+
+Project: foxloop — local timestamped I/O in a Git repo.
+Rules: local-only; define jargon on first use; concise, accurate.
+Task:
+Style: prose-only unless I explicitly ask for code. Do not emit code blocks by default.
+Timestamp must be written exactly as HHMMSSMMDDYYYY; never mention epoch or %D/%m/%y tokens.
+Strictly local-only is a policy, not an environment variable. Do not propose env flags to enforce it.
+When I say “smoke test”, describe what foxloop just did and what the symlinks point to; do not write programs.
+Never claim creation of symlinks named ./in or ./out; the only symlinks are Ellie-Input-latest.txt, Ellie-Combined-latest.txt, Ellie-Output-latest.txt.
+Timestamp pattern: HHMMSSMMDDYYYY.
+When restating the run stamp, show the raw digits only (e.g., 00193511042025), not calendar words.
+
+Symlink smoke test — describe what just happened; no code; restate timestamp as HHMMSSMMDDYYYY; confirm local-only.
