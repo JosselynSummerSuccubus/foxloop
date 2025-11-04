@@ -1,0 +1,10 @@
+Local-only it is! Let's break this down.
+
+In this project, we have a Git repository (a.k.a. repo) that contains a special setup called "foxloop." A **Git repository** is like a digital file cabinet where you store and manage your code files using the Git version control system.
+
+Now, within this repo, foxloop creates a loop of input/output operations. It reads from a file named Ellie-Input.txt, takes a snapshot of its contents at a specific time (down to seconds and milliseconds), and saves it as a new file with a timestamped name like Ellie-Input-<HHMMSSMMDDYYYY>.txt.
+
+Next, foxloop runs a local model using the Ollama tool (you can think of **Ollama** as a local AI assistant that helps with text-based tasks). The output from this process is then written to another file named Ellie-Output-<stamp>.txt. Finally, foxloop recreates an empty Ellie-Input.txt file and commits all these changes to the Git repo.
+
+So, in summary: foxloop is a local, timestamped I/O loop that reads input, runs a local model, generates output, and updates the Git repository with new files and snapshots.
+
