@@ -1,0 +1,6 @@
+
+[stderr]
+bash: -c: line 1: syntax error near unexpected token `run'
+bash: -c: line 1: `(command -v ollama) run ellie'
+
+[ellie_cmd exited non-zero]
