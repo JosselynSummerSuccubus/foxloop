@@ -1,0 +1,14 @@
+Here is a smoke test description that adheres to the provided facts and rules:
+
+Smoke Test: 
+Timestamp pattern: HHMMSSMMDDYYYY.
+Run stamp: 01055411042025.
+The foxloop process has completed, leaving behind the following symlinks:
+Ellie-Input-latest.txt points to Snapshot: Ellie-Input-01055411042025.txt
+Ellie-Combined-latest.txt points to Combined: Ellie-Combined-01055411042025.txt
+Ellie-Output-latest.txt points to Output: Ellie-Output-01055411042025.txt
+Policy enforced: strictly local-only.
+
+
+Timestamp pattern: HHMMSSMMDDYYYY
+Run stamp: 01081311042025
