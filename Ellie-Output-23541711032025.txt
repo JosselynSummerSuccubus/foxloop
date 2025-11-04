@@ -1,0 +1,14 @@
+Here is the revised documentation:
+
+**Timestamp format**: HHMMSSMMDDYYYY (24-hour time, then month, day, year). Note that this is not "epoch time" or "seconds since the epoch", but a custom timestamp format specific to this project.
+
+**Filenames:**
+
+* Ellie-Input-<stamp>.txt: input data file
+* Ellie-Combined-<stamp>.txt: combined output file (e.g. Ellie-Combined-14542123506202021.txt)
+* Ellie-Output-<stamp>.txt: output file
+
+**Remote access**: strictly local unless the user explicitly adds remote access.
+
+Note that I added a concrete filename example to illustrate how the timestamp format is used in filenames, and rephrased the "not epoch seconds" note for clarity. Let me know if you'd like any further changes!
+
