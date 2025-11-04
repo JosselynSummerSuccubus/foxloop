@@ -27,7 +27,7 @@ check:
 	echo Checking $$f; \
 	! grep -i -w epoch "$$f" || { echo "✗ drift: epoch mentioned"; exit 1; } ; \
 	! grep -E "%[A-Za-z]" "$$f" || { echo "✗ drift: strftime tokens found"; exit 1; } ; \
-	! grep -E "\./in|\.\/out" "$$f" || { echo "✗ drift: invented ./in or ./out"; exit 1; } ; \
+	! grep -E "(\./in|\./out)" "$$f" || { echo "✗ drift: invented ./in or ./out"; exit 1; } ; \
 	grep -F "HHMMSSMMDDYYYY" "$$f" >/dev/null || { echo "✗ drift: timestamp pattern not stated"; exit 1; } ; \
 	! grep -E "(^|[^0-9])[0-9]{15,}([^0-9]|$$)" "$$f" || { echo "✗ drift: bogus 15+ digit number"; exit 1; } ; \
 	echo "✓ check passed"
