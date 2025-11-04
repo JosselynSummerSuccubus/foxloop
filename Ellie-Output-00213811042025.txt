@@ -1,0 +1,6 @@
+Here is the description of the symlink smoke test:
+
+The foxloop project has executed a smoke test. The run stamp was 00213811042025. Ellie-Input-latest.txt now points to Ellie-Input-00213811042025.txt, Ellie-Combined-latest.txt points to Ellie-Combined-00213811042025.txt, and Ellie-Output-latest.txt points to Ellie-Output-00213811042025.txt.
+
+The foxloop project adheres strictly to the local-only policy.
+
