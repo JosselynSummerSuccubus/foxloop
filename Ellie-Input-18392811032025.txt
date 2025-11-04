@@ -1,0 +1,1 @@
+One-sentence status of foxloop; mention timestamped input/output and a git commit.
